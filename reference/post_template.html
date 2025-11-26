@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Modern Canon: Classical Typography for Digital Reading</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky header -->
+    <header class="sticky-header">
+        <div class="sticky-header-content">After the Book</div>
+        <!-- Dark mode toggle button -->
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Sticky footer -->
+    <footer class="sticky-footer">
+        <div class="sticky-footer-content">Synthetic Orality</div>
+    </footer>
+
+    <!-- Main page container -->
+    <div class="page-container">
+        <main class="main-column">
+            <header class="article-header">
+                <h1 class="article-title">The Modern Canon: Classical Typography for Digital Reading</h1>
+                <div class="article-metadata">
+                    <span class="article-author">Irwin Chen</span>
+                    <span class="article-date">November 24, 2025</span>
+                    <span class="article-reading-time">8 min read</span>
+                </div>
+                <div class="article-tags">
+                    <a href="#" class="tag">Typography</a>
+                    <a href="#" class="tag">Design</a>
+                    <a href="#" class="tag">Web Development</a>
+                    <a href="#" class="tag">Classical Proportions</a>
+                    <a href="#" class="tag">CSS Grid</a>
+                </div>
+            </header>
+
+            <article class="article-content">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <span class="note-anchor" data-note-id="note1">This opening paragraph demonstrates the classical proportion</span><span class="mobile-note">The 9-column grid derives from diagonal construction methods used in medieval manuscripts.</span> of text block to page, adapted for modern screens. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+                <p>The Van de Graaf canon, developed by the Dutch book designer J. A. van de Graaf, <span class="note-anchor" data-note-id="note2">reveals the geometric construction underlying many medieval manuscripts</span><span class="mobile-note">Van de Graaf discovered these proportions by analyzing medieval manuscripts, finding consistent geometric relationships across different scribal traditions.</span>. This method divides the page into ninths, creating harmonious proportions that have stood the test of time. Our modern interpretation maintains these proportions while accounting for the realities of digital reading.</p>
+
+                <h2>Proportional Harmony</h2>
+
+                <!-- Video figure example (two-column width) -->
+                <figure class="figure">
+                    <div class="figure-content">
+                        <video controls preload="metadata" style="background: #000;">
+                            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <figcaption class="figure-caption">
+                        Figure treatments support both images and video content seamlessly. The same responsive behavior applies: two-column width on desktop, full width on mobile.
+                    </figcaption>
+                </figure>
+
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. The text column width is <span class="note-anchor" data-note-id="note3">constrained to approximately 65 characters</span><span class="mobile-note">Research shows 45-75 characters per line is optimal for reading comfort and comprehension.</span> for optimal readability, while margins provide necessary breathing room and space for touch interaction on mobile devices.</p>
+
+                <p>Raúl Mario Rosarivo's analysis of Gutenberg's Bible revealed similar proportions, suggesting these weren't arbitrary choices but deliberate applications of mathematical relationships. <span class="note-anchor" data-note-id="note4">The golden ratio appears throughout</span><span class="mobile-note">The golden ratio (1.618) creates visual harmony that our eyes naturally find pleasing.</span>: in the relationship between text block and page, between upper and lower margins, and in the overall visual rhythm.</p>
+
+                <!-- Two-column width figure (becomes full width on mobile) -->
+                <figure class="figure">
+                    <div class="figure-content">
+                        <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=1200&h=800&fit=crop" alt="Medieval manuscript showing Van de Graaf proportions">
+                    </div>
+                    <figcaption class="figure-caption">
+                        Medieval manuscripts demonstrate the Van de Graaf canon, where geometric construction creates harmonious page proportions that balance text density with white space.
+                    </figcaption>
+                </figure>
+
+                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Modern screens present unique challenges: variable viewport sizes, different aspect ratios, and the need for responsive design. This template addresses these through CSS Grid, creating a flexible system that maintains classical proportions across devices.</p>
+
+                <h2>Digital Adaptations</h2>
+
+                <p><span class="note-anchor" data-note-id="note5">The minimum touch target of 44 pixels</span><span class="mobile-note">Touch targets follow iOS Human Interface Guidelines at 44px minimum for comfortable finger tapping.</span> ensures comfortable interaction on mobile devices, preventing accidental taps while maintaining the visual elegance of traditional book design. The grid system automatically adjusts for different screen sizes, collapsing the margin column on mobile while preserving essential spacing.</p>
+
+                <!-- Block quote with attribution -->
+                <blockquote class="blockquote">
+                    <p>The secret of good design is to make the page look as if it had not been designed at all, to let the words speak for themselves without the intrusion of visual tricks.</p>
+                    <p>A well-proportioned page invites reading through its quiet dignity rather than through novelty.</p>
+                    <div class="blockquote-attribution">Jan Tschichold, The Form of the Book</div>
+                </blockquote>
+
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+
+                <p>Typography follows a modular scale based on the golden ratio, creating a harmonious vertical rhythm. <span class="note-anchor" data-note-id="note6">Line height, paragraph spacing, and heading sizes</span><span class="mobile-note">Responsive typography uses clamp() for smooth scaling across viewports without breakpoints.</span> all derive from this fundamental proportion, ensuring visual consistency throughout the document.</p>
+
+                <!-- Unordered list example -->
+                <p>Key principles of classical typography include:</p>
+                <ul>
+                    <li>Harmonious proportions based on geometric construction</li>
+                    <li>Optimal line length for comfortable reading (45-75 characters)</li>
+                    <li>Consistent vertical rhythm through modular scale</li>
+                    <li>Careful attention to white space and margins</li>
+                    <li>Balance between text density and readability</li>
+                </ul>
+
+                <!-- Ordered list example -->
+                <p>The Van de Graaf canon construction follows these steps:</p>
+                <ol>
+                    <li>Begin with a rectangle in the desired page proportion</li>
+                    <li>Draw diagonal lines from corner to corner</li>
+                    <li>Draw diagonal lines through the half-page rectangles</li>
+                    <li>Where these diagonals intersect defines the text block corners</li>
+                    <li>The resulting margins maintain a 2:3:4:6 ratio (inner:top:outer:bottom)</li>
+                </ol>
+
+                <!-- Table example -->
+                <table>
+                    <caption>Typographic scale based on the golden ratio (φ = 1.618)</caption>
+                    <thead>
+                        <tr>
+                            <th>Element</th>
+                            <th>Scale Factor</th>
+                            <th>Size Range</th>
+                            <th>Usage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Body Text</td>
+                            <td>1×</td>
+                            <td>16–20px</td>
+                            <td>Paragraphs, main content</td>
+                        </tr>
+                        <tr>
+                            <td>H2 Heading</td>
+                            <td>φ²</td>
+                            <td>22–32px</td>
+                            <td>Section headings</td>
+                        </tr>
+                        <tr>
+                            <td>H1 Heading</td>
+                            <td>φ³</td>
+                            <td>28–48px</td>
+                            <td>Article title</td>
+                        </tr>
+                        <tr>
+                            <td>Margin Notes</td>
+                            <td>0.618×</td>
+                            <td>11–13px</td>
+                            <td>Sidenotes, annotations</td>
+                        </tr>
+                        <tr>
+                            <td>Captions</td>
+                            <td>0.8×</td>
+                            <td>13–15px</td>
+                            <td>Figure descriptions</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Pullquote -->
+                <aside class="pullquote">
+                    <p>Classical proportions aren't constraints—they're foundations for creating digital reading experiences that honor centuries of typographic wisdom.</p>
+                </aside>
+
+                <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. The responsive nature of this design means it adapts fluidly to any screen size while maintaining readability.</p>
+
+                <!-- Figure with image -->
+                <figure class="figure">
+                    <div class="figure-content">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1600&h=900&fit=crop" alt="Typography specimen showing classical proportions">
+                    </div>
+                    <figcaption class="figure-caption">
+                        A specimen demonstrating how the golden ratio scales across different viewport sizes while maintaining typographic harmony. Click any image to view full screen.
+                    </figcaption>
+                </figure>
+
+                <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, <span class="note-anchor" data-note-id="note7">similique sunt in culpa</span><span class="mobile-note">CSS Grid provides flexible layouts that maintain proportions while adapting to any viewport.</span> qui officia deserunt mollitia animi.</p>
+            </article>
+
+            <aside class="margin-column loading">
+                <div class="margin-note" data-for="note1">
+                    The 9-column grid derives from diagonal construction methods used in medieval manuscripts. This geometric approach ensures harmonious proportions that have been refined over centuries of bookmaking tradition.
+                </div>
+
+                <div class="margin-note" data-for="note2">
+                    Van de Graaf discovered these proportions by analyzing medieval manuscripts, finding consistent geometric relationships across different scribal traditions. See more about <a href="https://en.wikipedia.org/wiki/Canons_of_page_construction" target="_blank" rel="noopener">page construction canons</a>.
+                </div>
+
+                <div class="margin-note" data-for="note3">
+                    Research shows 45-75 characters per line is optimal for reading comfort and comprehension. This range balances eye movement with text density, preventing fatigue during extended reading sessions.
+                </div>
+
+                <div class="margin-note" data-for="note4">
+                    The golden ratio (1.618) creates visual harmony that our eyes naturally find pleasing. Learn more about the <a href="https://en.wikipedia.org/wiki/Golden_ratio" target="_blank" rel="noopener">golden ratio</a> in design.
+                </div>
+
+                <div class="margin-note" data-for="note5">
+                    Touch targets follow <a href="https://developer.apple.com/design/human-interface-guidelines/layout" target="_blank" rel="noopener">iOS Human Interface Guidelines</a> at 44px minimum for comfortable finger tapping.
+                </div>
+
+                <div class="margin-note" data-for="note6">
+                    Responsive typography uses clamp() for smooth scaling across viewports without breakpoints. This CSS function creates fluid typography that adapts seamlessly to any screen size while maintaining readability and proportions.
+                </div>
+
+                <div class="margin-note" data-for="note7">
+                    CSS Grid provides flexible layouts that maintain proportions while adapting to any viewport. Read more about <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout" target="_blank" rel="noopener">CSS Grid Layout</a>.
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

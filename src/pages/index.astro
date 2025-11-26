@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const chapters = await getCollection('chapters', ({ data }) => !data.draft);
+const sortedChapters = chapters.sort((a, b) => {
+  if (a.data.part !== b.data.part) {
+    return (a.data.part ?? 0) - (b.data.part ?? 0);
+  }
+  return (a.data.order ?? 0) - (b.data.order ?? 0);
+});
+---
+
+<Base title="After the Book" description="AI and the Post-Literate Future">
+  <div class="page-container">
+    <main class="main-column" style="display: block; max-width: 65ch;">
+      <header class="article-header">
+        <h1 class="article-title">After the Book</h1>
+        <p style="font-size: var(--text-h2); color: var(--text-secondary); margin-top: calc(var(--line-height) * -0.5);">
+          AI and the Post-Literate Future
+        </p>
+      </header>
+
+      <article class="article-content">
+        <p>
+          An exploration of how AI exploits human orality through conversational interfaces
+          that collapse the critical distance literacy provides.
+        </p>
+
+        <h2>Chapters</h2>
+
+        <nav>
+          <ul style="list-style: none; padding: 0;">
+            {sortedChapters.map((chapter) => (
+              <li style="margin: calc(var(--line-height) * 0.75) 0;">
+                <a
+                  href={`/${chapter.slug}`}
+                  style="color: var(--text); text-decoration: none; display: block;"
+                >
+                  <span style="font-weight: 500;">{chapter.data.title}</span>
+                  {chapter.data.description && (
+                    <span style="display: block; color: var(--text-secondary); font-size: var(--text-meta); margin-top: 0.25em;">
+                      {chapter.data.description}
+                    </span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </article>
+    </main>
+  </div>
+</Base>

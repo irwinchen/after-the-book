@@ -1,0 +1,23 @@
+{
+  "name": "after-the-book",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "After the Book: AI and the Post-Literate Future - Interactive web publication",
+  "scripts": {
+    "dev": "astro dev --port 4321",
+    "build": "astro build",
+    "build:graph": "node scripts/build-graph.js",
+    "preview": "astro preview --port 4321",
+    "check": "astro check",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^4.3.12",
+    "@astrojs/react": "^4.4.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "astro": "^5.16.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}

@@ -1,0 +1,32 @@
+---
+/**
+ * Figure Component
+ *
+ * Wraps images, videos, or interactive components with consistent styling.
+ * Supports lightbox functionality for images.
+ *
+ * Usage:
+ * <Figure caption="Description" alt="Alt text">
+ *   <img src="/images/example.jpg" />
+ * </Figure>
+ *
+ * For interactive components:
+ * <Figure caption="Interactive demo">
+ *   <MyComponent client:visible />
+ * </Figure>
+ */
+
+interface Props {
+  caption?: string;
+  alt?: string;
+}
+
+const { caption, alt } = Astro.props;
+---
+
+<figure class="figure">
+  <div class="figure-content">
+    <slot />
+  </div>
+  {caption && <figcaption class="figure-caption">{caption}</figcaption>}
+</figure>

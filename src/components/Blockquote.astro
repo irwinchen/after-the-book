@@ -1,0 +1,24 @@
+---
+/**
+ * Blockquote Component
+ *
+ * Styled block quote with optional attribution.
+ *
+ * Usage:
+ * <Blockquote attribution="Jan Tschichold, The Form of the Book">
+ *   The secret of good design is to make the page look as if it had not
+ *   been designed at all.
+ * </Blockquote>
+ */
+
+interface Props {
+  attribution?: string;
+}
+
+const { attribution } = Astro.props;
+---
+
+<blockquote class="blockquote">
+  <slot />
+  {attribution && <div class="blockquote-attribution">{attribution}</div>}
+</blockquote>
