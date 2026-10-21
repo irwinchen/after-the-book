@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Chapter from '../layouts/Chapter.astro';
 
 export async function getStaticPaths() {
-  const chapters = await getCollection('chapters');
+  const chapters = await getCollection('chapters', ({ data }) => !data.draft);
   return chapters.map((chapter) => ({
     params: { slug: chapter.slug },
     props: { chapter },

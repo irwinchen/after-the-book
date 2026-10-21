@@ -68,9 +68,9 @@ While writing a chapter, you'll hit gaps:
 
 ### 1. Start a Chapter
 
-1. Create note in appropriate Part folder (e.g., `03_Chapters/Part I/introduction.md`)
+1. Create note in the right section folder (e.g., `03_Chapters/Part I/every-baby-is-oral.md`). Check `docs/outline.md` for the chapter's slot and bullets
 2. Use Chapter template
-3. Fill in frontmatter: `slug`, `part`, `order`, `description`
+3. Fill in frontmatter: `slug`, `part` (0 = Introduction, 1-7 = Parts I-VII), `order`, `description`
 4. Set status to `outline`
 5. Drag card to "Outline" column on Kanban board (if not already there)
 
@@ -120,7 +120,7 @@ Before writing prose:
 
 ## Kanban Board Usage
 
-The Kanban board gives you a visual snapshot of all 20 chapters.
+The Kanban board gives you a visual snapshot of all 29 chapters.
 
 ### Columns
 
@@ -134,7 +134,7 @@ The Kanban board gives you a visual snapshot of all 20 chapters.
 
 ### How to Use
 
-1. **Start of project:** All 20 chapters are cards in "Outline" column
+1. **Start of project:** All 29 chapters are cards in "Outline" column
 2. **As you work:** Drag cards right as they progress
 3. **Daily glance:** See where everything stands
 4. **Planning:** Look at what's in Draft — those need revision. Look at what's in Outline — those need writing.

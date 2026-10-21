@@ -5,7 +5,7 @@ const chapters = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
-    part: z.number().min(1).max(4).optional(),
+    part: z.number().min(0).max(7).optional(), // 0 = Introduction, 1-7 = Parts I-VII
     order: z.number().optional(),
     tags: z.array(z.string()).default([]),
     related: z.array(z.string()).default([]),

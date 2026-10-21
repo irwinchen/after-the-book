@@ -4,7 +4,30 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**After the Book: AI and the Post-Literate Future** — an interactive web publication exploring how AI exploits human orality. Built with Astro, featuring multiple navigation modes including a 3D graph visualization.
+**After the Book: AI and the Post-Literate Future** — an interactive web publication asking how literate we ever were, and what happens now that text has outrun human attention. Built with Astro, featuring multiple navigation modes including a 3D graph visualization.
+
+## Current Thesis and Outline
+
+**The active outline is [`docs/outline.md`](docs/outline.md).** Read it before any content work. It replaces the four-part outline in older docs (archived at the bottom of the PRD).
+
+**Thesis:** Deep literacy has always belonged to a small clerisy inside an oral majority. AI is becoming a clerisy of machines. The question is what happens to the rest of us as we become lay literates again, and what new orality grows from that.
+
+**Arc:** scarcity → abundance → saturation → super-saturation, then what comes after.
+
+**Structure:** 8 sections, 29 chapters. In outline docs, the book title is the only H1, sections are H2, chapters are H3.
+
+| `part` | Section |
+|--------|---------|
+| 0 | Introduction: How Literate Were We? |
+| 1 | Part I: Oral by Default |
+| 2 | Part II: Scarcity |
+| 3 | Part III: Abundance |
+| 4 | Part IV: Saturation |
+| 5 | Part V: The Great Divide |
+| 6 | Part VI: Super-Saturation |
+| 7 | Part VII: After the Book |
+
+The thesis is still evolving. When it changes, update `docs/outline.md` first, then this section, the PRD, the work plan, and the vault setup doc.
 
 **Local paths:**
 - Astro project: `/Users/irwinchen/Documents/PostLiterate`
@@ -45,7 +68,7 @@ The Astro project is now initialized with:
 - Base.astro and Chapter.astro layouts
 - MarginNote, Figure, Blockquote, Pullquote components
 - Content collection for chapters with schema validation
-- Sample Introduction chapter demonstrating all components
+- Sample Introduction chapter demonstrating all components (old thesis, now `draft: true`)
 - Dynamic routing for chapters (`/[slug]`)
 
 **Still planned:**
@@ -176,7 +199,7 @@ Breakpoints:
 ---
 title: string                    # Chapter title
 slug: string                     # URL slug
-part: 1 | 2 | 3 | 4             # Book part
+part: 0-7                        # 0 = Introduction, 1-7 = Parts I-VII
 order: number                    # Order within part
 description: string              # Short description for meta/previews
 tags: string[]                   # Topic tags
@@ -194,7 +217,7 @@ draft: boolean                   # Exclude from build if true
 
 - **1,500-2,500 words** per chapter
 - **10-18 minutes** audio per episode
-- ~20 chapters total across 4 parts
+- 29 chapters total across 8 sections (see `docs/outline.md`)
 
 ## Component Patterns
 
@@ -242,7 +265,7 @@ For 200,000 years, our cognition
 
 - Nodes: Billboarded text labels (not 3D extruded type)
 - Edges: Thin lines connecting related nodes
-- Landmarks: Glowing beacons for each Part (I-IV) as orientation points
+- Landmarks: Glowing beacons for each section (Introduction + Parts I-VII) as orientation points
 - Background: Dark with subtle fog for depth
 - Colors: Nodes colored by Part using accent palette
 
@@ -266,7 +289,7 @@ Camera starts pulled back showing entire constellation. On "Enter," camera dives
 
 The author writes in an Obsidian vault. Export workflow:
 
-1. Chapters live in vault at `03_Chapters/Part X/`
+1. Chapters live in vault at `03_Chapters/Part X/` (or `03_Chapters/Introduction/`)
 2. Export script transforms:
    - `[[wikilinks]]` → standard markdown links
    - Margin note syntax → `<MarginNote>` components
@@ -388,6 +411,7 @@ Edit CSS variables in `src/styles/global.css`:
 
 ## Reference Documents
 
+- **Outline:** Current thesis and chapter outline in `docs/outline.md`
 - **PRD:** Full product requirements in `docs/after-the-book-prd.md`
 - **Work Plan:** Detailed phase timeline in `docs/work-plan.md`
 - **Workflow Guide:** Obsidian + Astro workflow in `docs/workflow-guide.md`
@@ -395,4 +419,4 @@ Edit CSS variables in `src/styles/global.css`:
 
 ## Author Notes
 
-This is a solo project by Irwin Chen. The content explores how AI exploits human orality through conversational interfaces that collapse critical distance. The form of the publication — interactive, multi-modal, navigable in 3D — is intentionally true to the subject matter: interrogating what a "book" can be in the post-literate era.
+This is a solo project by Irwin Chen. The content traces literacy from its first scribes to the age of AI-generated text, arguing that deep reading was always a minority practice inside an oral culture, and asking what happens when machines become the new clerisy. The form of the publication — interactive, multi-modal, navigable in 3D — is intentionally true to the subject matter: interrogating what a "book" can be in the post-literate era.

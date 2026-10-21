@@ -23,21 +23,21 @@
 │ PHASE 1: Navigation                                              Weeks 3-5 │
 │ Timeline, 3D graph, 2D fallback, landing page                              │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ PHASE 2: Content Push                                           Weeks 6-12 │
-│ Write all 20 chapters                                                      │
+│ PHASE 2: Content Push                                           Weeks 6-17 │
+│ Write all 29 chapters                                                      │
 │ Create figures and interactives as needed                                  │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ PHASE 3: Audio                                                 Weeks 13-16 │
+│ PHASE 3: Audio                                                 Weeks 18-24 │
 │ Record all chapters, podcast infrastructure, Patreon setup                 │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ PHASE 4: Polish + Launch                                       Weeks 17-18 │
+│ PHASE 4: Polish + Launch                                       Weeks 25-26 │
 │ Performance, accessibility, testing, soft launch                           │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-**Total timeline:** ~18 weeks (4.5 months)
+**Total timeline:** ~26 weeks (6 months)
 
-Saved 2 weeks because the reading experience template already exists.
+Saved 2 weeks because the reading experience template already exists. The Oct 2026 outline grew the book from 20 to 29 chapters, which added 8 weeks to writing and recording.
 
 ---
 
@@ -77,8 +77,6 @@ Saved 2 weeks because the reading experience template already exists.
 
 ### Phase 1: Navigation (Weeks 3-5)
 
-### Phase 1: Navigation (Weeks 3-5)
-
 **Goal:** All navigation modes working. Landing page complete.
 
 **Week 3:**
@@ -93,7 +91,7 @@ Saved 2 weeks because the reading experience template already exists.
 - Node interaction (hover, click to navigate)
 
 **Week 5:**
-- 3D graph: landmarks for Parts I-IV, entry animation
+- 3D graph: landmarks for each section (Introduction + Parts I–VII), entry animation
 - 2D fallback graph
 - Landing page with 3D hero
 - WebGL detection and graceful fallback
@@ -105,59 +103,73 @@ Saved 2 weeks because the reading experience template already exists.
 
 ---
 
-### Phase 2: Content Push (Weeks 6-12)
+### Phase 2: Content Push (Weeks 6-17)
 
-**Goal:** All 20 chapters written. Figures and interactives created as needed.
+**Goal:** All 29 chapters written. Figures and interactives created as needed.
 
-This is the writing-heavy phase. Development is light — mostly creating figures and fixing issues.
+This is the writing-heavy phase. Development is light — mostly creating figures and fixing issues. Chapters are written in book order. Full chapter bullets are in [`outline.md`](outline.md).
 
 | Week | Writing Target | Dev/Assets |
 |------|----------------|------------|
-| 6 | Introduction + "Oral Creatures" | |
-| 7 | "Defining Features of Orality" + "Literate Transformation" | Part I figures |
-| 8 | "Persistence of Orality" + "Cybernetics" | |
-| 9 | "Surveillance Capitalism" + "Nested Feedback Loops" | Feedback loop simulation |
-| 10 | "Ludic Loops" + "Technological Double Bind" | |
-| 11 | "Secondary Orality" + "Synthetic Orality" | |
-| 12 | "Collapse of Critical Distance" + "Tacit Knowledge" + "Post-Literate Transition" + Part IV (4 chapters) | Final figures |
+| 6 | Introduction: "Reading in a Distraction War Zone" + "The Question Behind 'Post-Literate'" | |
+| 7 | "Every Baby Is Oral" + "What Orality Is" | |
+| 8 | "A Brilliant Narrowing" + "Unbundling Literacy" | Reading/writing spectrum figure |
+| 9 | "Counting and Reciting" + "Mapping Literacy" + "Ten Percent" | Houston matrix + literacy-rate graph |
+| 10 | "Scripts and States" + "The Burning of the Maya Books" | Start research for "The Voice Comes Back" |
+| 11 | "The Chained Book" + "Lay Literacy" + "The Press Lets Loose" | Lifetime Shelf figure |
+| 12 | "Coleridge's Clerisy" + "Learning to Play the Language Instrument" + "Brain Fag" | |
+| 13 | "The Carothers–McLuhan Chain" + "Luria in Uzbekistan" + "What Schooling Does" | |
+| 14 | "The Voice Comes Back" + "Time Enough at Last" | |
+| 15 | "The Library of Babel" + "The Ratio of Record to Attention" + "Machines Reading for Us" | Arc table (four stages) |
+| 16 | "What Didn't Die" + "Synthetic Orality" | MIDI "Round Midnight" experiment |
+| 17 | "The New Lay Literacy" + "The Shakespeares of Minecraft" + revise Introduction | Final figures |
 
 **Writing pace:** 2-3 chapters/week = ~4,000-6,000 words/week
 
-Week 12 is heavier (5 chapters) but by then you'll have momentum. Adjust if needed.
+The Introduction is drafted first and revised last, once the thesis has settled. "The New Lay Literacy" and "The Voice Comes Back" are thin in the notes, so their research starts early (Week 10) and runs in the background.
 
 **Deliverables:**
-- All 20 chapters drafted and revised
+- All 29 chapters drafted and revised
 - Key figures created
 - 1-2 interactive simulations
 
 ---
 
-### Phase 3: Audio (Weeks 13-16)
+### Phase 3: Audio (Weeks 18-24)
 
 **Goal:** All chapters recorded. Podcast infrastructure live. Patreon configured.
 
-**Week 13:**
+**Week 18:**
 - Set up S3 bucket + CloudFront for audio hosting
 - Build AudioPlayer component
 - Create podcast RSS endpoint
-- Record Introduction (test run)
+- Record Introduction (2 chapters, test run)
 
-**Week 14:**
+**Week 19:**
 - Create /listen page
 - Submit to Apple Podcasts, Spotify
 - Set up Patreon with tiers
-- Record Part I (5 chapters)
+- Record Part I: Oral by Default (4 chapters)
 
-**Week 15:**
-- Record Part II (5 chapters)
-- Record Part III (5 chapters)
+**Week 20:**
+- Record Part II: Scarcity (5 chapters)
 
-**Week 16:**
-- Record Part IV (4 chapters)
+**Week 21:**
+- Record Part III: Abundance (3 chapters)
+- Record Part IV: Saturation (3 chapters)
+
+**Week 22:**
+- Record Part V: The Great Divide (4 chapters)
+
+**Week 23:**
+- Record Part VI: Super-Saturation (4 chapters)
+
+**Week 24:**
+- Record Part VII: After the Book (4 chapters)
 - Test all audio on mobile
 - Verify podcast feeds working in apps
 
-**Recording pace:** ~5 chapters/week = 50-90 minutes of audio/week
+**Recording pace:** ~4-6 chapters/week = 40-100 minutes of audio/week
 
 **Deliverables:**
 - All chapters have audio
@@ -167,17 +179,17 @@ Week 12 is heavier (5 chapters) but by then you'll have momentum. Adjust if need
 
 ---
 
-### Phase 4: Polish + Launch (Weeks 17-18)
+### Phase 4: Polish + Launch (Weeks 25-26)
 
 **Goal:** Everything works perfectly. Soft launch.
 
-**Week 17:**
+**Week 25:**
 - Performance audit (Lighthouse, Core Web Vitals)
 - Accessibility audit (keyboard nav, screen reader, reduce motion)
 - Cross-browser testing (Chrome, Safari, Firefox, mobile)
 - Fix any bugs found
 
-**Week 18:**
+**Week 26:**
 - SEO: meta tags, Open Graph, structured data
 - Set up Umami analytics
 - Final content review (typos, broken links)
@@ -241,16 +253,16 @@ Build in explicit decision moments:
 - Are all navigation modes working?
 - Ready to start writing?
 
-**End of Week 9 (mid-content):**
+**End of Week 11 (mid-content):**
 - Is the writing pace sustainable?
 - Any chapters taking longer than expected?
-- Adjust Weeks 10-12 if needed
+- Adjust Weeks 12-17 if needed
 
-**End of Week 12:**
+**End of Week 17:**
 - All chapters done? If not, push audio back.
 - Are figures/interactives complete?
 
-**End of Week 16:**
+**End of Week 24:**
 - All audio recorded?
 - Ready to polish?
 
@@ -263,8 +275,8 @@ Things that could slow you down:
 | Risk | Mitigation |
 |------|------------|
 | 3D graph takes longer than expected | Build 2D first, 3D can be "enhancement" |
-| Writing pace slower than 2 chapters/week | Extend timeline or cut chapters |
-| Audio recording issues | Test early (Week 13), adjust equipment/process |
+| Writing pace slower than 2 chapters/week | Extend timeline or cut chapters (first cuts: fold "Mapping Literacy" into the Introduction, merge "Luria in Uzbekistan" into "What Schooling Does") |
+| Audio recording issues | Test early (Week 18), adjust equipment/process |
 | Scope creep on interactives | Limit to 2 simulations max |
 | Perfectionism | "Done is better than perfect" — you can always revise post-launch |
 
@@ -300,7 +312,7 @@ Since we're starting now, here's the detailed breakdown:
 | 9:30-10:30 | Create all templates: Source, Concept, Chapter, Figure |
 | 10:30-11:00 | Create Dashboard with Dataview queries |
 | 11:00-11:30 | Create Kanban board for chapter tracking |
-| 11:30-12:00 | Create Project Home MOC with all 20 chapter links |
+| 11:30-12:00 | Create Project Home MOC with all 29 chapter links |
 
 **End of day:** Vault is fully configured, empty but ready.
 
@@ -428,27 +440,37 @@ Update weekly:
 
 ### Chapters
 
-| # | Chapter | Status | Words | Audio |
-|---|---------|--------|-------|-------|
-| 1 | Introduction | Not started | — | — |
-| 2 | Oral Creatures | Not started | — | — |
-| 3 | Defining Features of Orality | Not started | — | — |
-| 4 | The Literate Transformation | Not started | — | — |
-| 5 | The Persistence of Orality | Not started | — | — |
-| 6 | Cybernetics: Communication and Control | Not started | — | — |
-| 7 | Surveillance Capitalism as Cybernetics | Not started | — | — |
-| 8 | Nested Feedback Loops | Not started | — | — |
-| 9 | Ludic Loops and the Deconstruction of Narrative | Not started | — | — |
-| 10 | The Technological Double Bind | Not started | — | — |
-| 11 | Secondary Orality and Training Data | Not started | — | — |
-| 12 | Synthetic Orality | Not started | — | — |
-| 13 | The Collapse of Critical Distance | Not started | — | — |
-| 14 | Tacit Knowledge and Embodiment | Not started | — | — |
-| 15 | The Post-Literate Transition | Not started | — | — |
-| 16 | Bateson's Learning Levels | Not started | — | — |
-| 17 | Second-Order Solutions | Not started | — | — |
-| 18 | What to Preserve, What to Enhance | Not started | — | — |
-| 19 | A New Synthesis | Not started | — | — |
+| # | Section | Chapter | Status | Words | Audio |
+|---|---------|---------|--------|-------|-------|
+| 1 | Introduction | Reading in a Distraction War Zone | Outline | — | — |
+| 2 | Introduction | The Question Behind "Post-Literate" | Outline | — | — |
+| 3 | I | Every Baby Is Oral | Outline | — | — |
+| 4 | I | What Orality Is | Outline | — | — |
+| 5 | I | A Brilliant Narrowing | Outline | — | — |
+| 6 | I | Unbundling Literacy | Outline | — | — |
+| 7 | II | Counting and Reciting: Sumer, Babylon, Egypt | Outline | — | — |
+| 8 | II | Mapping Literacy | Outline | — | — |
+| 9 | II | Ten Percent: Greece and Rome | Outline | — | — |
+| 10 | II | Scripts and States: China and Japan | Outline | — | — |
+| 11 | II | The Burning of the Maya Books | Outline | — | — |
+| 12 | III | The Chained Book | Outline | — | — |
+| 13 | III | Lay Literacy | Outline | — | — |
+| 14 | III | The Press Lets Loose | Outline | — | — |
+| 15 | IV | Coleridge's Clerisy | Outline | — | — |
+| 16 | IV | Learning to Play the Language Instrument | Outline | — | — |
+| 17 | IV | Brain Fag | Outline | — | — |
+| 18 | V | The Carothers–McLuhan Chain | Outline | — | — |
+| 19 | V | Luria in Uzbekistan | Outline | — | — |
+| 20 | V | What Schooling Does | Outline | — | — |
+| 21 | V | The Voice Comes Back | Outline | — | — |
+| 22 | VI | Time Enough at Last | Outline | — | — |
+| 23 | VI | The Library of Babel | Outline | — | — |
+| 24 | VI | The Ratio of Record to Attention | Outline | — | — |
+| 25 | VI | Machines Reading for Us | Outline | — | — |
+| 26 | VII | What Didn't Die | Outline | — | — |
+| 27 | VII | Synthetic Orality | Outline | — | — |
+| 28 | VII | The New Lay Literacy | Outline | — | — |
+| 29 | VII | The Shakespeares of Minecraft | Outline | — | — |
 
 Status: Not started → Outline → Draft → Revised → Final → Published
 
@@ -490,4 +512,9 @@ Status: Not started → In progress → Working → Polished
 
 **Week 2:**
 - (to be filled in)
+
+**2026-10-21: Outline restructured**
+- New thesis and outline in [`outline.md`](outline.md). 8 sections, 29 chapters (was 4 parts, ~20 chapters)
+- Schedule extended from ~18 to ~26 weeks: writing Weeks 6-17, audio Weeks 18-24, polish Weeks 25-26
+- Old Introduction draft ("The Voice in the Machine") set to `draft: true`. Material to reuse in "Synthetic Orality"
 

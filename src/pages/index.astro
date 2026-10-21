@@ -23,11 +23,16 @@ const sortedChapters = chapters.sort((a, b) => {
 
       <article class="article-content">
         <p>
-          An exploration of how AI exploits human orality through conversational interfaces
-          that collapse the critical distance literacy provides.
+          Deep literacy has always belonged to a small clerisy inside an oral majority.
+          AI is becoming a clerisy of machines. What happens to the rest of us as we
+          become lay literates again, and what new orality grows from that?
         </p>
 
         <h2>Chapters</h2>
+
+        {sortedChapters.length === 0 && (
+          <p style="color: var(--text-secondary);">Chapters are on the way.</p>
+        )}
 
         <nav>
           <ul style="list-style: none; padding: 0;">

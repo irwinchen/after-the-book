@@ -10,11 +10,13 @@
 
 ### Vision
 
-A web-native "book" that explores how AI exploits human orality — published in a form that interrogates what a book can be in the post-literate era. The work combines longform essays with interactive visualizations, offering multiple navigation modes that let readers move through the material chronologically, associatively, or linearly.
+A web-native "book" that asks how literate we ever were, and what happens now that text has outrun human attention — published in a form that interrogates what a book can be in the post-literate era. The work combines longform essays with interactive visualizations, offering multiple navigation modes that let readers move through the material chronologically, associatively, or linearly.
 
 ### Core Thesis
 
-For two hundred thousand years, the human brain was shaped by speech—by the give-and-take of face-to-face conversation. Then writing made language visible, enabling the slow, solitary work of abstraction and higher-order thought. AI chatbots exploit the oral mind. They let us converse with civilization's written knowledge, collapsing the critical distance that reading once provided.
+Deep literacy has always belonged to a small clerisy inside an oral majority. AI is becoming a clerisy of machines. The question is what happens to the rest of us as we become lay literates again, and what new orality grows from that.
+
+The book follows one arc: **scarcity → abundance → saturation → super-saturation**, then what comes after. The thesis is still evolving. The current outline lives in [`docs/outline.md`](outline.md).
 
 ---
 
@@ -22,7 +24,7 @@ For two hundred thousand years, the human brain was shaped by speech—by the gi
 
 ### Primary Goals
 
-1. **Publish the work** — Four parts, ~20 chapters, with prose, margin notes, and embedded interactives
+1. **Publish the work** — Eight sections (Introduction + Parts I–VII), 29 chapters, with prose, margin notes, and embedded interactives
 2. **Multiple navigation modes** — Timeline (chronological), Graph (associative), Linear (traditional)
 3. **Interactive figures** — The Timeline of Human Communication as the primary visualization; additional simulations for feedback loops, learning levels, etc.
 4. **Responsive reading experience** — Desktop with margin notes, mobile with inline expandable notes
@@ -57,36 +59,58 @@ For two hundred thousand years, the human brain was shaped by speech—by the gi
 
 **Chapter length target:** 1,500-2,500 words (~10-18 min audio)
 
-**Total estimated length:** 30,000-50,000 words across ~20 chapters
+**Total estimated length:** 45,000-70,000 words across 29 chapters
+
+Full outline with chapter bullets: [`docs/outline.md`](outline.md). Sections are H2, chapters are H3.
 
 ```
-Part I: Orality in the Brain
-  - Introduction
-  - Oral Creatures
-  - Defining Features of Orality
-  - The Literate Transformation
-  - The Persistence of Orality
+Introduction: How Literate Were We?
+  - Reading in a Distraction War Zone
+  - The Question Behind "Post-Literate"
 
-Part II: The Cybernetic Human
-  - Cybernetics: Communication and Control
-  - Surveillance Capitalism as Cybernetics
-  - Nested Feedback Loops
-  - Ludic Loops and the Deconstruction of Narrative
-  - The Technological Double Bind
+Part I: Oral by Default
+  - Every Baby Is Oral
+  - What Orality Is
+  - A Brilliant Narrowing
+  - Unbundling Literacy
 
-Part III: The AI Transformation
-  - Secondary Orality and Training Data
+Part II: Scarcity
+  - Counting and Reciting: Sumer, Babylon, Egypt
+  - Mapping Literacy
+  - Ten Percent: Greece and Rome
+  - Scripts and States: China and Japan
+  - The Burning of the Maya Books
+
+Part III: Abundance
+  - The Chained Book
+  - Lay Literacy
+  - The Press Lets Loose
+
+Part IV: Saturation
+  - Coleridge's Clerisy
+  - Learning to Play the Language Instrument
+  - Brain Fag
+
+Part V: The Great Divide
+  - The Carothers–McLuhan Chain
+  - Luria in Uzbekistan
+  - What Schooling Does
+  - The Voice Comes Back
+
+Part VI: Super-Saturation
+  - Time Enough at Last
+  - The Library of Babel
+  - The Ratio of Record to Attention
+  - Machines Reading for Us
+
+Part VII: After the Book
+  - What Didn't Die
   - Synthetic Orality
-  - The Collapse of Critical Distance
-  - Tacit Knowledge and Embodiment
-  - The Post-Literate Transition
-
-Part IV: The Choice Ahead
-  - Bateson's Learning Levels
-  - Second-Order Solutions
-  - What to Preserve, What to Enhance
-  - A New Synthesis
+  - The New Lay Literacy
+  - The Shakespeares of Minecraft
 ```
+
+**Frontmatter `part` values:** 0 = Introduction, 1–7 = Parts I–VII.
 
 ---
 
@@ -268,7 +292,7 @@ The primary navigation visualization and opening figure.
       "date": -100000,
       "label": "Human speech emerges",
       "description": "Anatomically modern humans develop spoken language",
-      "chapter": "oral-creatures"
+      "chapter": "every-baby-is-oral"
     }
   ]
 }
@@ -297,7 +321,7 @@ Text and nodes floating in navigable 3D space — typography as interface, infor
 - Nodes as floating text labels (billboarded to face camera, not extruded 3D type)
 - Node size/brightness by connection count or importance
 - Edges as thin lines or subtle curves connecting nodes
-- Four distinct clusters for Parts I-IV, spatially separated
+- Eight distinct clusters, one per section (Introduction + Parts I–VII), spatially separated
 - Landmark "pillars" or glowing markers for each Part — visible from anywhere as orientation points
 - Fog/atmosphere for depth — distant nodes fade
 - Subtle particle field or grid for spatial grounding
@@ -305,7 +329,7 @@ Text and nodes floating in navigable 3D space — typography as interface, infor
 
 **Layout:**
 - 3D force-directed algorithm positions nodes
-- Parts cluster in quadrants or vertical layers
+- Sections cluster along the arc (scarcity → abundance → saturation → super-saturation) or in vertical layers
 - Manual override for key nodes if needed
 - Introduction node prominent/central as entry point
 
@@ -662,7 +686,7 @@ video:
   - [ ] Scene setup, lighting, fog
   - [ ] Node rendering with billboarded text
   - [ ] Edge rendering
-  - [ ] Landmark beacons for Parts I-IV
+  - [ ] Landmark beacons for each section (Introduction + Parts I–VII)
   - [ ] Orbit controls
   - [ ] Fly-through controls
   - [ ] Mode switching (Tab)
@@ -677,10 +701,14 @@ video:
 
 ### Phase 3: Content (Week 7-12)
 
-- [ ] Migrate/write Part I chapters
-- [ ] Migrate/write Part II chapters
-- [ ] Migrate/write Part III chapters
-- [ ] Migrate/write Part IV chapters
+- [ ] Write Introduction (2 chapters)
+- [ ] Write Part I: Oral by Default (4 chapters)
+- [ ] Write Part II: Scarcity (5 chapters)
+- [ ] Write Part III: Abundance (3 chapters)
+- [ ] Write Part IV: Saturation (3 chapters)
+- [ ] Write Part V: The Great Divide (4 chapters)
+- [ ] Write Part VI: Super-Saturation (4 chapters)
+- [ ] Write Part VII: After the Book (4 chapters)
 - [ ] Create/commission figures and images
 - [ ] Build additional interactive simulations
 
@@ -694,8 +722,8 @@ video:
 - [ ] Record Introduction chapter (pilot)
 - [ ] Test player + RSS feed validation
 - [ ] Submit to Apple Podcasts, Spotify
-- [ ] Record remaining Part I chapters
-- [ ] Continue recording Parts II-IV (ongoing)
+- [ ] Record Part I chapters
+- [ ] Continue recording Parts II–VII (ongoing)
 
 ### Phase 5: Polish (Week 17-18)
 
@@ -893,7 +921,7 @@ umami.track('sponsor-click');
 5. **Responsive:** Full functionality on desktop, graceful fallback on mobile
 6. **Performant:** Lighthouse score > 90 (excluding 3D page which may be lower)
 7. **Accessible:** 2D fallback works, keyboard navigation throughout, reduce-motion respected
-8. **Complete:** All four parts published with margin notes, figures, and audio
+8. **Complete:** All eight sections published with margin notes, figures, and audio
 
 ---
 
@@ -903,3 +931,44 @@ umami.track('sponsor-click');
 - Existing timeline app: React/TypeScript/Vite at `/Users/irwinchen/Documents/timeline/timeline-app`
 - Obsidian vault: `/Users/irwinchen/vaults/Orality`
 - MOCs: Book structure and chapter outlines in vault
+
+---
+
+## Appendix: Previous Thesis and Outline (pre Oct 2026)
+
+Replaced on 2026-10-21 by the outline in [`docs/outline.md`](outline.md). Kept here for reference. Parts of it, especially the collapse of critical distance, carry into the "Synthetic Orality" chapter.
+
+**Previous core thesis:**
+
+For two hundred thousand years, the human brain was shaped by speech—by the give-and-take of face-to-face conversation. Then writing made language visible, enabling the slow, solitary work of abstraction and higher-order thought. AI chatbots exploit the oral mind. They let us converse with civilization's written knowledge, collapsing the critical distance that reading once provided.
+
+**Previous structure (four parts, ~20 chapters):**
+
+```
+Part I: Orality in the Brain
+  - Introduction
+  - Oral Creatures
+  - Defining Features of Orality
+  - The Literate Transformation
+  - The Persistence of Orality
+
+Part II: The Cybernetic Human
+  - Cybernetics: Communication and Control
+  - Surveillance Capitalism as Cybernetics
+  - Nested Feedback Loops
+  - Ludic Loops and the Deconstruction of Narrative
+  - The Technological Double Bind
+
+Part III: The AI Transformation
+  - Secondary Orality and Training Data
+  - Synthetic Orality
+  - The Collapse of Critical Distance
+  - Tacit Knowledge and Embodiment
+  - The Post-Literate Transition
+
+Part IV: The Choice Ahead
+  - Bateson's Learning Levels
+  - Second-Order Solutions
+  - What to Preserve, What to Enhance
+  - A New Synthesis
+```

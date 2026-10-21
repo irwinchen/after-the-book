@@ -24,10 +24,14 @@ After the Book/
 │   └── Podcasts/
 ├── 02_Concepts/                 # Atomic concept notes
 ├── 03_Chapters/                 # Publishable chapter drafts
+│   ├── Introduction/
 │   ├── Part I/
 │   ├── Part II/
 │   ├── Part III/
-│   └── Part IV/
+│   ├── Part IV/
+│   ├── Part V/
+│   ├── Part VI/
+│   └── Part VII/
 ├── 04_Figures/                  # Figure descriptions, data, sketches
 ├── 05_Audio/                    # Recording notes, scripts, timestamps
 ├── 06_Meta/                     # Project management
@@ -47,7 +51,7 @@ After the Book/
 
 **02_Concepts/** — Atomic notes. One idea per note. These are your building blocks. Named by concept: `Synthetic Orality.md`, `Ludic Loops.md`, `Tacit Knowledge.md`
 
-**03_Chapters/** — Publishable drafts. These export to Astro. Strict frontmatter. Named by slug: `introduction.md`, `oral-creatures.md`
+**03_Chapters/** — Publishable drafts. These export to Astro. Strict frontmatter. Named by slug: `every-baby-is-oral.md`, `lay-literacy.md`
 
 **04_Figures/** — Notes about each figure: what it should show, data sources, sketch ideas, alt text. Links to relevant chapters.
 
@@ -103,11 +107,11 @@ updated:
 type: chapter
 title: "Synthetic Orality"
 slug: synthetic-orality
-part: 3
+part: 7          # 0 = Introduction, 1-7 = Parts I-VII
 order: 2
-description: "AI synthesizes literate knowledge with oral presence, creating unprecedented power to modify behavior."
-tags: [orality, AI, surveillance-capitalism]
-related: [introduction, cybernetics, post-literate-transition]
+description: "AI talks back. Super-saturation reaches the voice, not just text."
+tags: [orality, AI, secondary-orality]
+related: [the-voice-comes-back, machines-reading-for-us, the-new-lay-literacy]
 audio:
   recorded: false
   duration: 
@@ -468,7 +472,7 @@ This can be a manual step or automated via GitHub Action when vault is committed
 Your Obsidian graph and your site's 3D graph can share DNA:
 
 **In Obsidian:**
-- Link chapters to each other: `[[introduction]]`, `[[oral-creatures]]`
+- Link chapters to each other: `[[lay-literacy]]`, `[[the-new-lay-literacy]]`
 - The `related` frontmatter can be auto-generated from these links
 
 **Export script:**
@@ -493,40 +497,63 @@ Create `06_Meta/MOCs/Project Home.md`:
 - [[Timeline Data]]
 - [[Graph Data]]
 
-## Parts
+## Thesis
+Deep literacy has always belonged to a small clerisy inside an oral majority. AI is becoming a clerisy of machines. What happens to the rest of us as we become lay literates again, and what new orality grows from that?
 
-### Part I: Orality in the Brain
-- [[introduction]]
-- [[oral-creatures]]
-- [[defining-features-of-orality]]
-- [[literate-transformation]]
-- [[persistence-of-orality]]
+Full outline with chapter bullets: `docs/outline.md` in the Astro repo.
 
-### Part II: The Cybernetic Human
-- [[cybernetics-communication-and-control]]
-- [[surveillance-capitalism-as-cybernetics]]
-- [[nested-feedback-loops]]
-- [[ludic-loops]]
-- [[technological-double-bind]]
+## Sections
 
-### Part III: The AI Transformation
-- [[secondary-orality-and-training-data]]
+### Introduction: How Literate Were We?
+- [[reading-in-a-distraction-war-zone]]
+- [[the-question-behind-post-literate]]
+
+### Part I: Oral by Default
+- [[every-baby-is-oral]]
+- [[what-orality-is]]
+- [[a-brilliant-narrowing]]
+- [[unbundling-literacy]]
+
+### Part II: Scarcity
+- [[counting-and-reciting]]
+- [[mapping-literacy]]
+- [[ten-percent]]
+- [[scripts-and-states]]
+- [[the-burning-of-the-maya-books]]
+
+### Part III: Abundance
+- [[the-chained-book]]
+- [[lay-literacy]]
+- [[the-press-lets-loose]]
+
+### Part IV: Saturation
+- [[coleridges-clerisy]]
+- [[the-language-instrument]]
+- [[brain-fag]]
+
+### Part V: The Great Divide
+- [[the-carothers-mcluhan-chain]]
+- [[luria-in-uzbekistan]]
+- [[what-schooling-does]]
+- [[the-voice-comes-back]]
+
+### Part VI: Super-Saturation
+- [[time-enough-at-last]]
+- [[the-library-of-babel]]
+- [[the-ratio-of-record-to-attention]]
+- [[machines-reading-for-us]]
+
+### Part VII: After the Book
+- [[what-didnt-die]]
 - [[synthetic-orality]]
-- [[collapse-of-critical-distance]]
-- [[tacit-knowledge-and-embodiment]]
-- [[post-literate-transition]]
-
-### Part IV: The Choice Ahead
-- [[bateson-learning-levels]]
-- [[second-order-solutions]]
-- [[what-to-preserve-what-to-enhance]]
-- [[new-synthesis]]
+- [[the-new-lay-literacy]]
+- [[the-shakespeares-of-minecraft]]
 
 ## Status
-- Chapters drafted: X / 20
-- Chapters final: X / 20
-- Audio recorded: X / 20
-- Total words: X / ~40,000
+- Chapters drafted: X / 29
+- Chapters final: X / 29
+- Audio recorded: X / 29
+- Total words: X / ~58,000
 
 ## Recent Activity
 ```dataview
@@ -565,3 +592,40 @@ If pulling content from `/Users/irwinchen/vaults/Orality`:
 6. Link concepts to planned chapters
 
 The research transfers. The writing starts clean.
+
+---
+
+## Appendix: Previous Project Home Sections (pre Oct 2026)
+
+Replaced on 2026-10-21 by the outline in `docs/outline.md`. Kept for reference.
+
+```markdown
+## Parts
+
+### Part I: Orality in the Brain
+- [[introduction]]
+- [[oral-creatures]]
+- [[defining-features-of-orality]]
+- [[literate-transformation]]
+- [[persistence-of-orality]]
+
+### Part II: The Cybernetic Human
+- [[cybernetics-communication-and-control]]
+- [[surveillance-capitalism-as-cybernetics]]
+- [[nested-feedback-loops]]
+- [[ludic-loops]]
+- [[technological-double-bind]]
+
+### Part III: The AI Transformation
+- [[secondary-orality-and-training-data]]
+- [[synthetic-orality]]
+- [[collapse-of-critical-distance]]
+- [[tacit-knowledge-and-embodiment]]
+- [[post-literate-transition]]
+
+### Part IV: The Choice Ahead
+- [[bateson-learning-levels]]
+- [[second-order-solutions]]
+- [[what-to-preserve-what-to-enhance]]
+- [[new-synthesis]]
+```
